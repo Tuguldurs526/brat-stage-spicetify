@@ -4,9 +4,9 @@
 
 # BRAT/STAGE
 
-**Your music. Your words. Your entire screen.**
+**Make every track a full-screen experience.**
 
-Immersive BRAT-style fullscreen lyrics with kinetic word reveals, cinematic colors, music-video backdrops, and a customizable auto-hiding player.
+A cinematic lyrics experience for Spotify, with animated typography, synchronized word reveals, reactive color palettes, video backdrops, and an auto-hiding player.
 
 **Available for [Spicetify](https://spicetify.app/) + [SpotiKit](https://spotikit.com/).** One project, two native builds.
 
@@ -18,7 +18,7 @@ Immersive BRAT-style fullscreen lyrics with kinetic word reveals, cinematic colo
 
 *Actual user-supplied Spotify screenshot. Your colors and layout depend on your settings.*
 
-## See it in motion
+## Preview
 
 <div align="center">
 <img src="screenshots/word-reveal-demo.gif" alt="BRAT-style lyric words appearing on screen" width="780" />
@@ -26,7 +26,7 @@ Immersive BRAT-style fullscreen lyrics with kinetic word reveals, cinematic colo
 
 *Animated browser preview with original demo lyrics and simulated playback. Real word timing depends on the song's lyric source.*
 
-## What makes it different
+## Features
 
 | | |
 |---|---|
